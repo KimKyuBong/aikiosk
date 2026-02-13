@@ -42,21 +42,22 @@ Clear-Host
 Write-Header "AI 학습의 여정 - 실행기"
 Write-Host "부산수학문화관 전시용 AI 학습 체험 게임`n" -ForegroundColor $Cyan
 
-# 1. Python 확인
-Write-Header "1단계: Python 확인"
+# 1. Python & uv 확인
+Write-Header "1단계: Python & uv 확인"
 
+# Python 확인
 try {
     $pythonVersion = python --version 2>$null
     if ($LASTEXITCODE -eq 0 -and $pythonVersion) {
         Write-Success "Python 설치됨: $pythonVersion"
         
-        # 버전 확인 (3.9 이상 필요)
+        # 버전 확인 (3.10 이상 필요)
         $versionMatch = $pythonVersion -match "Python (\d+)\.(\d+)"
         if ($versionMatch) {
             $major = [int]$matches[1]
             $minor = [int]$matches[2]
-            if ($major -lt 3 -or ($major -eq 3 -and $minor -lt 9)) {
-                Write-Error "Python 3.9 이상이 필요합니다. 현재 버전: $major.$minor"
+            if ($major -lt 3 -or ($major -eq 3 -and $minor -lt 10)) {
+                Write-Error "Python 3.10 이상이 필요합니다. 현재 버전: $major.$minor"
                 Write-Host "https://python.org 에서 최신 버전을 다운로드하세요." -ForegroundColor $Yellow
                 Read-Host "`nEnter 키를 눌러 종료..."
                 exit 1
@@ -77,17 +78,45 @@ try {
     exit 1
 }
 
+# uv 확인 및 설치
+try {
+    $uvVersion = uv --version 2>$null
+    if ($LASTEXITCODE -eq 0 -and $uvVersion) {
+        Write-Success "uv 설치됨: $uvVersion"
+    } else {
+        throw "uv not found"
+    }
+} catch {
+    Write-Warning "uv가 설치되지 않았습니다. 자동으로 설치합니다..."
+    try {
+        powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+        if ($LASTEXITCODE -eq 0) {
+            Write-Success "uv 설치 완료"
+            # PATH 새로고침
+            $env:Path = [System.Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path", "User")
+        } else {
+            throw "uv install failed"
+        }
+    } catch {
+        Write-Error "uv 설치 실패"
+        Write-Host "수동으로 설치하려면 다음 명령어를 실행하세요:" -ForegroundColor $Yellow
+        Write-Host 'powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"' -ForegroundColor $Cyan
+        Read-Host "`nEnter 키를 눌러 종료..."
+        exit 1
+    }
+}
+
 # 2. 가상환경 확인/생성
 Write-Header "2단계: 가상환경 확인"
 
-$venvPath = Join-Path $PSScriptRoot "venv"
+$venvPath = Join-Path $PSScriptRoot ".venv"
 
 if (Test-Path $venvPath) {
     Write-Success "가상환경이 이미 존재합니다"
 } else {
     Write-Host "가상환경을 생성합니다..." -ForegroundColor $Yellow
     try {
-        python -m venv venv
+        uv venv
         if ($LASTEXITCODE -eq 0) {
             Write-Success "가상환경 생성 완료"
         } else {
@@ -95,61 +124,40 @@ if (Test-Path $venvPath) {
         }
     } catch {
         Write-Error "가상환경 생성 실패"
-        Write-Host "Python venv 모듈이 설치되어 있는지 확인하세요." -ForegroundColor $Yellow
+        Write-Host "uv가 제대로 설치되어 있는지 확인하세요." -ForegroundColor $Yellow
         Read-Host "`nEnter 키를 눌러 종료..."
         exit 1
     }
 }
 
-# 3. 가상환경 활성화
-Write-Header "3단계: 가상환경 활성화"
+# 3. 의존성 설치
+Write-Header "3단계: 필요한 패키지 설치"
 
-$activateScript = Join-Path $venvPath "Scripts\Activate.ps1"
+$pyprojectPath = Join-Path $PSScriptRoot "pyproject.toml"
 
-if (Test-Path $activateScript) {
+if (Test-Path $pyprojectPath) {
+    Write-Host "pyproject.toml에서 의존성을 설치합니다..." -ForegroundColor $Yellow
     try {
-        & $activateScript
-        Write-Success "가상환경 활성화 완료"
+        uv sync
+        if ($LASTEXITCODE -eq 0) {
+            Write-Success "패키지 설치 완료 (uv sync)"
+        } else {
+            throw "uv sync failed"
+        }
     } catch {
-        Write-Error "가상환경 활성화 실패"
+        Write-Error "패키지 설치 실패"
+        Write-Host "인터넷 연결을 확인하고 다시 시도해주세요." -ForegroundColor $Yellow
         Read-Host "`nEnter 키를 눌러 종료..."
         exit 1
     }
 } else {
-    Write-Error "활성화 스크립트를 찾을 수 없습니다: $activateScript"
-    Read-Host "`nEnter 키를 눌러 종료..."
-    exit 1
-}
-
-# 4. 패키지 설치
-Write-Header "4단계: 필요한 패키지 설치"
-
-$packages = @("fastapi", "uvicorn", "torch", "numpy", "jinja2", "pydantic")
-$needsInstall = $false
-
-# 이미 설치된 패키지 확인
-foreach ($pkg in $packages) {
-    $installed = pip show $pkg 2>$null
-    if (-not $installed) {
-        $needsInstall = $true
-        break
-    }
-}
-
-if (-not $needsInstall) {
-    Write-Success "모든 패키지가 이미 설치되어 있습니다"
-} else {
-    Write-Host "필요한 패키지를 설치합니다..." -ForegroundColor $Yellow
-    Write-Host "(처음 설치 시 몇 분 정도 소요될 수 있습니다)`n" -ForegroundColor $Gray
-    
+    Write-Warning "pyproject.toml이 없습니다. 기본 패키지를 설치합니다..."
     try {
-        pip install --upgrade pip
-        pip install $packages
-        
+        uv pip install fastapi uvicorn torch numpy jinja2 pydantic
         if ($LASTEXITCODE -eq 0) {
             Write-Success "패키지 설치 완료"
         } else {
-            throw "pip install failed"
+            throw "uv pip install failed"
         }
     } catch {
         Write-Error "패키지 설치 실패"
@@ -159,8 +167,8 @@ if (-not $needsInstall) {
     }
 }
 
-# 5. 서버 실행
-Write-Header "5단계: 서버 실행"
+# 4. 서버 실행
+Write-Header "4단계: 서버 실행"
 
 $mainPyPath = Join-Path $PSScriptRoot "main.py"
 
@@ -189,7 +197,7 @@ Write-Host "`n⛔ 서버를 종료하려면 Ctrl+C를 누르세요`n" -Foregroun
 
 # 서버 실행
 try {
-    python main.py
+    uv run python main.py
 } catch {
     Write-Error "서버 실행 중 오류 발생"
     Write-Host $_.Exception.Message -ForegroundColor $Red

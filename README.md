@@ -19,7 +19,16 @@
 
 ### 방법 2: 수동 설치
 
-#### 1단계: Python 설치 확인
+#### 1단계: uv 설치
+
+```powershell
+# PowerShell에서 실행
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+설치 후 PowerShell을 재시작하거나 `refreshenv` 명령어를 실행하세요.
+
+#### 2단계: Python 설치 확인
 
 ```powershell
 python --version
@@ -28,28 +37,17 @@ python --version
 - Python이 없다면: https://python.org 에서 **Python 3.9 이상** 다운로드 및 설치
 - 설치 시 **"Add Python to PATH"** 꼭 체크!
 
-#### 2단계: 가상환경 생성 및 활성화
+#### 3단계: 의존성 설치
 
 ```powershell
-# 가상환경 생성
-python -m venv venv
-
-# 가상환경 활성화
-.\venv\Scripts\activate
-```
-
-활성화되면 프롬프트 앞에 `(venv)`가 표시됩니다.
-
-#### 3단계: 필요한 패키지 설치
-
-```powershell
-pip install fastapi uvicorn torch numpy jinja2 pydantic
+# pyproject.toml에 정의된 의존성 설치
+uv sync
 ```
 
 #### 4단계: 서버 실행
 
 ```powershell
-python main.py
+uv run python main.py
 ```
 
 #### 5단계: 브라우저에서 접속
@@ -72,20 +70,17 @@ chmod +x start-mac.sh
 ### 수동 설치
 
 ```bash
-# 1. Python 설치 확인
+# 1. uv 설치
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# 2. Python 설치 확인
 python3 --version
 
-# 2. 가상환경 생성
-python3 -m venv venv
+# 3. 의존성 설치 (pyproject.toml 기준)
+uv sync
 
-# 3. 가상환경 활성화
-source venv/bin/activate
-
-# 4. 패키지 설치
-pip install fastapi uvicorn torch numpy jinja2 pydantic
-
-# 5. 서버 실행
-python main.py
+# 4. 서버 실행
+uv run python main.py
 ```
 
 ---
@@ -100,6 +95,8 @@ prototype/
 ├── static/
 │   ├── js/              # 자바스크립트 파일
 │   └── css/             # 스타일 파일
+├── pyproject.toml       # 프로젝트 설정 및 의존성
+├── uv.lock              # 의존성 잠금 파일
 ├── start-windows.ps1    # Windows 자동 실행 스크립트
 ├── start-mac.sh         # Mac/Linux 자동 실행 스크립트
 └── README.md            # 이 파일
@@ -125,6 +122,10 @@ prototype/
 
 ## ❓ 문제 해결
 
+### "uv" 명령어를 찾을 수 없습니다
+→ uv가 설치되지 않았거나 PATH에 등록되지 않았습니다.
+→ 터미널을 재시작하거나 PATH를 새로고침하세요.
+
 ### "python" 명령어를 찾을 수 없습니다
 → Python이 설치되지 않았거나 PATH에 등록되지 않았습니다.
 → https://python.org 에서 Python 3.9 이상 설치 ("Add Python to PATH" 체크!)
@@ -133,8 +134,8 @@ prototype/
 → 다른 프로그램이 8080 포트를 사용 중입니다.
 → main.py 파일에서 `port=8080`을 다른 숫자(예: 8000)로 변경 후 재실행
 
-### 패키지 설치 오류
-→ 가상환경이 활성화되었는지 확인하세요 (프롬프트에 `(venv)` 표시)
+### 의존성 설치 오류
+→ `uv sync` 명령어를 실행했는지 확인하세요
 → 인터넷 연결을 확인하세요
 
 ### 브라우저가 자동으로 안 열립니다
