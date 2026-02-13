@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 학습의 여정 - 부산수학문화관</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <!-- MathJax for LaTeX equations -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo">🧠</span>
+            <h1>AI 학습의 여정</h1>
+        </div>
+        <div class="nav-stages">
+            <button class="stage-btn active" data-stage="1-1">
+                <span class="stage-num">1-1</span>
+                <span class="stage-label">AI 회귀 학습</span>
+            </button>
+            <button class="stage-btn" data-stage="1-2">
+                <span class="stage-num">1-2</span>
+                <span class="stage-label">내가 회귀선 그리기</span>
+            </button>
+            <button class="stage-btn" data-stage="2">
+                <span class="stage-num">2</span>
+                <span class="stage-label">퍼셉트론</span>
+            </button>
+            <button class="stage-btn" data-stage="3">
+                <span class="stage-num">3</span>
+                <span class="stage-label">신경망</span>
+            </button>
+        </div>
+        <div class="nav-help">
+            <button id="help-btn" class="icon-btn">❓</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Stage 1-1: AI Linear Regression (Auto) -->
+        <section id="stage-1-1" class="stage-container active">
+            <div class="stage-header">
+                <h2>🎯 1-1단계: AI가 배우는 과정</h2>
+                <p class="stage-description">
+                    좌표평면에 점들을 찍어보세요. 점이 2개 이상이면 AI가 자동으로 최적의 회귀선을 찾아갑니다.
+                </p>
+            </div>
+            
+            <div class="stage-content">
+                <div class="canvas-section">
+                    <div class="canvas-wrapper">
+                        <canvas id="stage1-1-canvas" width="400" height="400"></canvas>
+                        <div class="canvas-overlay">
+                            <div id="stage1-1-hint" class="hint-text">📍 점을 클릭하여 데이터를 추가하세요<br>AI가 자동으로 회귀선을 학습합니다!</div>
+                        </div>
+                    </div>
+                    
+                    <div class="controls">
+                        <button id="stage1-1-clear" class="btn btn-secondary">
+                            🗑️ 초기화
+                        </button>
+                        <button id="stage1-1-train" class="btn btn-primary" disabled>
+                            🤖 AI 추세선 그리기
+                        </button>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-panel param-panel">
+                        <h3>🧭 파라미터 공간 (w, b)</h3>
+                        <div class="param-canvas-wrap">
+                            <div id="stage1-1-param-3d" class="param-3d"></div>
+                            <div class="param-values">
+                                <span>w: <span id="stage1-1-param-w">-</span></span>
+                                <span>b: <span id="stage1-1-param-b">-</span></span>
+                            </div>
+                        </div>
+                        <div class="param-legend">
+                            <span><span class="legend-dot start"></span> 시작점</span>
+                            <span><span class="legend-dot path"></span> 이동 경로</span>
+                            <span><span class="legend-dot current"></span> 현재</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="below-section">
+                    <div class="info-panel">
+                        <h3>📊 AI 학습 상태</h3>
+                        <div class="metrics">
+                            <div class="metric">
+                                <span class="metric-label">에포크:</span>
+                                <span id="stage1-1-epoch" class="metric-value">0</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">오차(MSE):</span>
+                                <span id="stage1-1-mse" class="metric-value">-</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">기울기:</span>
+                                <span id="stage1-1-slope" class="metric-value">-</span>
+                                <span id="stage1-1-slope-change" class="metric-sub">(변화: -)</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Y절편:</span>
+                                <span id="stage1-1-intercept" class="metric-value">-</span>
+                                <span id="stage1-1-intercept-change" class="metric-sub">(변화: -)</span>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <div id="stage1-1-progress" class="progress-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="info-panel educational">
+                        <h3>🎓 학습 원리</h3>
+                        <div id="stage1-1-explanation" class="explanation">
+                            <p><strong>경사하강법(Gradient Descent)</strong>은 AI가 데이터에 가장 잘 맞는 직선을 찾는 방법입니다.</p>
+                            <ul>
+                                <li>점들과 직선 사이의 <strong>오차(MSE)</strong>를 계산</li>
+                                <li>오차가 작아지는 방향으로 직선 조정</li>
+                                <li>점진적으로 최적의 직선에 수렴</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <button id="stage1-1-next" class="btn btn-success">
+                        다음 단계로 ➡️
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stage 1-2: User Draws Regression Line -->
+        <section id="stage-1-2" class="stage-container">
+            <div class="stage-header">
+                <h2>✏️ 1-2단계: 내가 회귀선 그리기</h2>
+                <p class="stage-description">
+                    주어진 산점도를 보고 직접 회귀선을 그려보세요! 그 후 AI와 비교합니다.
+                </p>
+            </div>
+            
+            <div class="stage-content">
+                <div class="canvas-section">
+                    <div class="canvas-wrapper">
+                        <canvas id="stage1-2-canvas" width="400" height="400"></canvas>
+                        <div class="canvas-overlay">
+                            <div id="stage1-2-hint" class="hint-text">✏️ 마우스로 드래그하여 회귀선을 그려보세요!<br>그 후 AI 학습 시작 버튼을 눌러 비교하세요</div>
+                        </div>
+                    </div>
+                    
+                    <div class="controls">
+                        <button id="stage1-2-new-data" class="btn btn-secondary">
+                            🔄 새로운 데이터
+                        </button>
+                        <button id="stage1-2-clear" class="btn btn-secondary">
+                            🗑️ 초기화
+                        </button>
+                        <button id="stage1-2-train" class="btn btn-primary" disabled>
+                            🤖 AI 학습 시작
+                        </button>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-panel">
+                        <h3>📊 비교 결과</h3>
+                        <div class="comparison-result" id="comparison-result" style="display: none;">
+                            <div class="score-display">
+                                <div class="score-circle">
+                                    <span id="match-score">0%</span>
+                                </div>
+                                <p class="score-label">일치도</p>
+                            </div>
+                            <div class="comparison-details">
+                                <div class="comparison-row">
+                                    <span class="label">내 기울기:</span>
+                                    <span id="user-slope" class="value">-</span>
+                                </div>
+                                <div class="comparison-row">
+                                    <span class="label">AI 기울기:</span>
+                                    <span id="ai-slope" class="value">-</span>
+                                </div>
+                                <div class="comparison-row">
+                                    <span class="label">내 Y절편:</span>
+                                    <span id="user-intercept" class="value">-</span>
+                                </div>
+                                <div class="comparison-row">
+                                    <span class="label">AI Y절편:</span>
+                                    <span id="ai-intercept" class="value">-</span>
+                                </div>
+                            </div>
+                            <div id="winner-announcement" class="winner-announcement"></div>
+                        </div>
+                        <div id="waiting-message" class="waiting-message">
+                            <p>✏️ 먼저 회귀선을 그려보세요!</p>
+                        </div>
+                    </div>
+
+                    <div class="info-panel educational">
+                        <h3>🎓 AI 학습 상태</h3>
+                        <div class="metrics">
+                            <div class="metric">
+                                <span class="metric-label">에포크:</span>
+                                <span id="stage1-2-epoch" class="metric-value">0</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">오차(MSE):</span>
+                                <span id="stage1-2-mse" class="metric-value">-</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">기울기:</span>
+                                <span id="stage1-2-slope" class="metric-value">-</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Y절편:</span>
+                                <span id="stage1-2-intercept" class="metric-value">-</span>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <div id="stage1-2-progress" class="progress-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stage 2: Perceptron -->
+        <section id="stage-2" class="stage-container">
+            <div class="stage-header">
+                <h2>⚡ 2단계: 분류 대결 - 뉴런이 배우는 법</h2>
+                <p class="stage-description">
+                    두 종류의 도형을 배치하고, 퍼셉트론이 결정 경계를 학습하는 과정을 관찰하세요.
+                </p>
+            </div>
+            
+            <div class="stage-content">
+                <div class="canvas-section">
+                    <div class="canvas-wrapper">
+                        <canvas id="stage2-canvas" width="400" height="400"></canvas>
+                        <div class="canvas-overlay">
+                            <div id="stage2-hint" class="hint-text">🔵 원형 또는 🟠 삼각형을 선택하여 배치하세요</div>
+                        </div>
+                    </div>
+                    
+                    <div class="controls">
+                        <div class="shape-selector">
+                            <button id="select-circle" class="shape-btn active" data-shape="circle">
+                                🔵 원형 (0)
+                            </button>
+                            <button id="select-triangle" class="shape-btn" data-shape="triangle">
+                                🟠 삼각형 (1)
+                            </button>
+                        </div>
+                        <button id="stage2-clear" class="btn btn-secondary">
+                            🗑️ 초기화
+                        </button>
+                        <button id="stage2-train" class="btn btn-primary" disabled>
+                            🚀 AI 학습 시작
+                        </button>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-panel">
+                        <h3>📊 학습 상태</h3>
+                        <div class="metrics">
+                            <div class="metric">
+                                <span class="metric-label">에포크:</span>
+                                <span id="stage2-epoch" class="metric-value">0</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">오류:</span>
+                                <span id="stage2-error" class="metric-value">-</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">정확도:</span>
+                                <span id="stage2-accuracy" class="metric-value">-</span>
+                            </div>
+                        </div>
+                        <div class="weights-display">
+                            <div class="weight">
+                                <span>w₁:</span>
+                                <span id="stage2-w1">-</span>
+                            </div>
+                            <div class="weight">
+                                <span>w₂:</span>
+                                <span id="stage2-w2">-</span>
+                            </div>
+                            <div class="weight">
+                                <span>b:</span>
+                                <span id="stage2-bias">-</span>
+                            </div>
+                        </div>
+                        <div class="progress-container">
+                            <div id="stage2-progress" class="progress-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="info-panel educational">
+                        <h3>🎓 학습 원리</h3>
+                        <div id="stage2-explanation" class="explanation">
+                            <p><strong>퍼셉트론(Perceptron)</strong>은 가장 간단한 인공 뉴런입니다.</p>
+                            <ul>
+                                <li>가중치(w)와 편향(b)으로 결정 경계 정의</li>
+                                <li>잘못 분류된 데이터를 보며 가중치 조정</li>
+                                <li>w₁×x₁ + w₂×x₂ + b = 0 이 결정 경계</li>
+                            </ul>
+                            <div class="formula">
+                                예측 = 1 if w·x + b ≥ 0, else 0
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="stage2-next" class="btn btn-success" disabled>
+                        다음 단계로 ➡️
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stage 3: MLP -->
+        <section id="stage-3" class="stage-container">
+            <div class="stage-header">
+                <h2>🧠 3단계: 신경망 퍼즐 - 층이 깊어지면?</h2>
+                <p class="stage-description">
+                    선형 분류로는 해결할 수 없는 문제를 신경망이 어떻게 푸는지 확인하세요.
+                </p>
+            </div>
+            
+            <div class="stage-content">
+                <div class="canvas-section">
+                    <div class="canvas-wrapper">
+                        <canvas id="stage3-canvas" width="400" height="400"></canvas>
+                        <div class="canvas-overlay">
+                            <div id="stage3-hint" class="hint-text">패턴을 생성하고 AI가 비선형 분류를 학습하는 과정을 관찰하세요</div>
+                        </div>
+                    </div>
+                    
+                    <div class="controls">
+                        <div class="pattern-selector">
+                            <button id="pattern-xor" class="pattern-btn active" data-pattern="xor">
+                                ❌ XOR 패턴
+                            </button>
+                            <button id="pattern-circle" class="pattern-btn" data-pattern="circle">
+                                ⭕ 원형 패턴
+                            </button>
+                        </div>
+                        <button id="stage3-generate" class="btn btn-secondary">
+                            🔄 새로운 데이터
+                        </button>
+                        <button id="stage3-train" class="btn btn-primary">
+                            🚀 AI 학습 시작
+                        </button>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-panel">
+                        <h3>📊 학습 상태</h3>
+                        <div class="metrics">
+                            <div class="metric">
+                                <span class="metric-label">에포크:</span>
+                                <span id="stage3-epoch" class="metric-value">0</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">손실:</span>
+                                <span id="stage3-loss" class="metric-value">-</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">정확도:</span>
+                                <span id="stage3-accuracy" class="metric-value">-</span>
+                            </div>
+                        </div>
+                        <div class="network-viz">
+                            <canvas id="network-canvas" width="200" height="150"></canvas>
+                        </div>
+                        <div class="progress-container">
+                            <div id="stage3-progress" class="progress-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="info-panel educational">
+                        <h3>🎓 학습 원리</h3>
+                        <div id="stage3-explanation" class="explanation">
+                            <p><strong>다층 퍼셉트론(MLP)</strong>은 은닉층을 통해 비선형 문제를 해결합니다.</p>
+                            <ul>
+                                <li>은닉층이 특징을 추출하고 변환</li>
+                                <li>역전파(Backpropagation)로 가중치 학습</li>
+                                <li>복잡한 결정 경계 형성 가능</li>
+                            </ul>
+                            <div class="architecture">
+                                입력(2) → 은닉층(4) → 출력(1)
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="stage3-complete" class="btn btn-success" disabled>
+                        🎉 완료!
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Help Modal -->
+    <div id="help-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>🎮 게임 가이드</h2>
+            <div class="guide-content">
+                <section>
+                    <h3>1-1단계: AI 회귀 학습</h3>
+                    <p>좌표평면에 점을 찍으면 AI가 자동으로 최적의 회귀선을 찾습니다.</p>
+                </section>
+                <section>
+                    <h3>1-2단계: 내가 회귀선 그리기</h3>
+                    <p>주어진 산점도에 직접 회귀선을 그리고 AI와 비교해보세요.</p>
+                </section>
+                <section>
+                    <h3>2단계: 퍼셉트론 분류</h3>
+                    <p>두 종류의 도형을 배치하고 결정 경계가 형성되는 과정을 확인하세요.</p>
+                </section>
+                <section>
+                    <h3>3단계: 신경망</h3>
+                    <p>비선형 문제를 은닉층을 통해 해결하는 과정을 체험하세요.</p>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Completion Modal -->
+    <div id="completion-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>🎊 축하합니다!</h2>
+            <p>AI 학습의 모든 단계를 완료했습니다!</p>
+            <div class="achievement">
+                <div class="badge">🏆</div>
+                <p>AI 마스터</p>
+            </div>
+            <button id="restart-btn" class="btn btn-primary">다시 시작</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="/static/js/stage1-1.js"></script>
+    <script src="/static/js/stage1-2.js"></script>
+    <script src="/static/js/stage2.js"></script>
+    <script src="/static/js/stage3.js"></script>
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

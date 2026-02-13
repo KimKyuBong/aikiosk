@@ -1,0 +1,31 @@
+[project]
+name = "ai-learning-journey"
+version = "0.1.0"
+description = "부산수학문화관 AI 학습 체험 게임"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.8",
+    "httpx>=0.28.1",
+    "jinja2>=3.1.5",
+    "numpy>=2.2.3",
+    "torch>=2.2.0",
+    "uvicorn>=0.34.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.black]
+line-length = 88
+target-version = ['py39']

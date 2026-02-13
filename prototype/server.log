@@ -1,0 +1,958 @@
+INFO:     Started server process [29623]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65323 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65323 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65323 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65323 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65346 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65345 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65347 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65349 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65348 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49176 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49176 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49571 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49571 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49571 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49578 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49579 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49577 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49580 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49581 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49581 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49581 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49632 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49632 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49632 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49632 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49632 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50249 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50249 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50249 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50255 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50256 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50258 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50257 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50259 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50259 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50350 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50350 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50350 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50563 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50563 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50563 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50565 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50571 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50570 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50572 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50573 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50572 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50635 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50635 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50635 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50644 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50643 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50642 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50641 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50645 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50645 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50894 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50894 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50894 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50900 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50903 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50901 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50902 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50904 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50904 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51432 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51432 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51432 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51438 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51440 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51439 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51442 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51441 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51439 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51487 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51487 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51487 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51493 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51487 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51494 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51495 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51496 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51495 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51988 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51988 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51988 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51994 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51996 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51995 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51997 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51998 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51996 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52164 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52207 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52207 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53670 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53670 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53670 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53676 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53677 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53678 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53680 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53679 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53680 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54899 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54899 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54899 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54905 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54906 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54908 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54907 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54909 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54907 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54979 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54979 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55327 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55327 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55327 - "GET /static/js/stage1-1.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55756 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55756 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55756 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55756 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55762 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55763 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55764 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55765 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55764 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55764 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55764 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55764 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55762 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55766 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55765 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55756 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55763 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55762 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55762 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55762 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55762 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55765 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55766 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55764 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55763 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55756 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55756 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56134 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56134 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56134 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56140 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56142 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56143 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56144 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56141 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56143 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56143 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56143 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56143 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56403 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56403 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56403 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56411 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56409 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56410 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56412 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56413 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56412 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56412 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56471 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57104 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57104 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57104 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57110 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57112 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57111 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57113 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57114 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57114 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57114 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57650 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57657 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57658 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57660 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57659 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57660 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57660 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58142 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58142 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58142 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58149 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58148 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58150 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58151 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58152 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58152 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58188 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59348 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59348 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59348 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59350 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59355 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59356 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59357 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59358 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59356 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62905 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62905 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62905 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63445 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63445 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63445 - "GET /static/css/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63448 - "GET /static/js/stage1-1.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63449 - "GET /static/js/main.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63451 - "GET /static/js/stage1-2.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49571 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49571 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49571 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49577 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49578 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49580 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49579 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49581 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49581 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50011 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50011 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50011 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50011 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50017 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50018 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50019 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50020 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50020 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50020 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50021 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50021 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50021 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50155 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50156 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50157 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50155 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50156 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50021 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50021 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50021 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50021 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50156 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50155 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50157 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50156 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50021 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50155 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50155 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50881 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50881 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50881 - "GET /static/js/main.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51948 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51948 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51948 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51948 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51968 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51974 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51973 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51975 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51976 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51975 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52104 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52104 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52104 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52106 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52111 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52112 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52113 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52114 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52114 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52114 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52114 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52114 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52111 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52106 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52113 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52104 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52112 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52104 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52104 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52104 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52112 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52111 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52114 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52113 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52106 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52111 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52111 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52111 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52113 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52106 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52112 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52104 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52114 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52104 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53638 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53638 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53802 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53809 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53808 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53811 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53810 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53812 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53812 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53808 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53809 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53810 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53811 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53810 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53810 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53810 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53809 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53811 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53808 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53811 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53812 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53812 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53808 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53811 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53810 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53809 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53809 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55295 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55295 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55295 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55301 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55302 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55303 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55304 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55305 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55305 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55435 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55920 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55920 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55920 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55927 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55926 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55928 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55929 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55930 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55928 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56260 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56260 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56260 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56269 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56264 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56268 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56263 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56270 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56270 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56585 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56585 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56585 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56595 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56593 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56597 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56594 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56596 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56594 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57188 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57188 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57188 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57195 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57194 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57198 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57196 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57197 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57194 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57194 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57194 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57194 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57197 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57196 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57188 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57198 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57195 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57198 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57243 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57243 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57243 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57250 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57252 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57251 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57249 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57253 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57253 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57488 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57488 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57488 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57494 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57496 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57495 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57497 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57498 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57498 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57573 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57573 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57573 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57581 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57582 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57583 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57585 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57584 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57584 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57584 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57584 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57584 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57585 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57583 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57573 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57581 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57582 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57581 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57581 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57581 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57581 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57583 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57582 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57573 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57585 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57584 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57582 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59611 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59611 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59611 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59618 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59617 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59620 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59619 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59621 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59621 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59664 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59664 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59664 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59664 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59670 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59671 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59672 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59673 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59672 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63206 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63206 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63206 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63213 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63214 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63212 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63215 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63216 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63214 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63214 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63214 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63214 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63212 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63213 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63214 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63216 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63215 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63216 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63719 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63719 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63719 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63725 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63726 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63728 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63727 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63729 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63726 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63726 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63726 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63728 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63726 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63727 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63725 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63729 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63719 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63719 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63719 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63719 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63719 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63727 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63725 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63729 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63728 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63726 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63726 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63726 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63726 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63726 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63728 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63729 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63725 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63719 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63727 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63727 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63727 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63727 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63727 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63725 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63729 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63719 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63726 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63728 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63725 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63952 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64001 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64001 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64001 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64007 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64001 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64009 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64008 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64010 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64009 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64011 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64011 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64011 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64063 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64061 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64060 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64062 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64059 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64059 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64063 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64060 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64011 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64061 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64062 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64062 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64062 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64062 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64062 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64060 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64011 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64063 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64061 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64175 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64175 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64175 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64185 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64184 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64175 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64183 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64183 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64175 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64177 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64177 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64175 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64183 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64183 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64175 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64182 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64182 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64175 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64183 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64175 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64177 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64177 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64182 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64184 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64175 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64183 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64564 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64564 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64564 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64571 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64572 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64570 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64573 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64572 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64572 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64572 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64572 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64564 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64573 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64570 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64571 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64574 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64564 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64661 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64661 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64661 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64666 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64667 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64669 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64668 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64671 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64671 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64740 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64740 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64740 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64746 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64747 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64748 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64750 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64916 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64916 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64922 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64920 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64923 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64926 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64925 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64949 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64949 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64949 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64957 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64956 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64959 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64958 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64955 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64955 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65081 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65081 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65081 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65084 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65085 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65089 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65090 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65091 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65091 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65127 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65127 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65127 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65133 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65135 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65127 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65132 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65134 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65134 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65132 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65135 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65133 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65127 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65137 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65127 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65127 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65127 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65127 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65137 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65132 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65135 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65133 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65133 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65173 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65173 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65173 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65180 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65181 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65182 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65183 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65182 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65182 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65182 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65179 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65173 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65182 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65181 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65180 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65183 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65183 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65183 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65183 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65183 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65180 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65173 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65182 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65181 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65181 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65181 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65181 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65181 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65173 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65183 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65179 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65182 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65180 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65182 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49323 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49323 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49323 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49330 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49329 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49331 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49332 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49333 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49333 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49333 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49333 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49333 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49330 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49323 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49329 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49331 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49332 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49329 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49717 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49717 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49717 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49722 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49721 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49723 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49726 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49727 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49727 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49761 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50078 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50078 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50078 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50083 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50087 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50083 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50139 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54346 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54346 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54346 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54348 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54350 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54354 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54355 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54356 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54356 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54407 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54865 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54865 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54865 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54873 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54871 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54875 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54872 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54874 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54872 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54872 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55491 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55491 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55491 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55497 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55498 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55500 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55929 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55929 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55929 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55935 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55936 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55937 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55938 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55938 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55935 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55937 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55936 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55935 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55935 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55935 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55935 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55937 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55936 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55939 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55975 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55936 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55935 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55937 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55935 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55935 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55935 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55935 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55937 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55936 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55936 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55936 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55936 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55937 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55936 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55935 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56253 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56253 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56253 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56259 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56260 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56262 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56261 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56263 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56263 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56298 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57007 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57007 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57007 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57015 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57013 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57016 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57017 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57013 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57013 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57199 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57199 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57199 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57199 - "GET /static/js/stage1-2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57205 - "GET /static/js/stage1-1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57207 - "GET /static/js/stage3.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57206 - "GET /static/js/stage2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57208 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57208 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57208 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58709 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58832 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60479 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60479 - "GET /static/css/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60484 - "GET /static/js/main.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60486 - "GET /static/js/stage1-2.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60485 - "GET /static/js/stage1-1.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60487 - "GET /static/js/stage2.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60489 - "GET /static/js/stage3.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60489 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60547 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60611 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60681 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61796 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61562 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61954 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61954 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61954 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61954 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61954 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61954 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61954 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61954 - "POST /api/regression/train HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61965 - "POST /api/regression/train HTTP/1.1" 200 OK
